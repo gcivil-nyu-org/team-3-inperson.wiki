@@ -13,17 +13,6 @@ The Administrator's responsibility is to manage the users and the content they p
 
 # Epics
 
-## Registration, Onboarding, & Account Management - User
-
-* As a user I want to create an account by providing email, username, and password so I can officially be a user.
-* As a user I want to be able to log off so that no one else can hop on my computer and edit my data.  
-* As a user I want to log in with my email and password so I can use the product. 
-* As a user I want to be able to edit my profile, like my profile picture, so I can customize my online persona.
-
-## Reviewing Books, Commenting/Chatting, Finding Friends - User
-* As a user I  want to be able to see other users’ comments on books so I can see what people think about a book.
-* As a user I want to be able to leave a comment on a book so I can express my thoughts and interact with the app and with the community.
-
 ## Swiping Through Books - User
 * As a user I want to be using a clean, efficient, [bootstrapped] web page so I can easily use the site
 * As a user I want to read info about each book so I know more before I make my decision
@@ -36,7 +25,17 @@ The Administrator's responsibility is to manage the users and the content they p
 * As a user I want to be able to change the way I organize a book in my bookshelf so I can keep my online info up to date with my real life thoughts.
 * As a user I want to be able to see where the book is located so I can get a physical copy or e-book.
 * As a user I want to be able to put my books on the website so that I can publicize them.
-* As a user I want to be able to swipe on books in a secret genre so that no one else knows I am interested in that genre. 
+* As a user I want to be able to swipe on books in a secret genre so that no one else knows I am interested in that genre.
+
+## Registration, Onboarding, & Account Management - User
+* As a user I want to create an account by providing email, username, and password so I can officially be a user.
+* As a user I want to be able to log off so that no one else can hop on my computer and edit my data.  
+* As a user I want to log in with my email and password so I can use the product. 
+* As a user I want to be able to edit my profile, like my profile picture, so I can customize my online persona.
+
+## Reviewing Books, Commenting/Chatting, Finding Friends - User
+* As a user I  want to be able to see other users’ comments on books so I can see what people think about a book.
+* As a user I want to be able to leave a comment on a book so I can express my thoughts and interact with the app and with the community. 
 
 ## Finding Out Where to Buy or Rent Book - User
 
