@@ -13,7 +13,7 @@ The Administrator's responsibility is to manage the users and the content they p
 
 # Epics
 
-## Account Registration and Management - User
+## Registration, Onboarding, & Account Management - User
 
 * As a user I want to create an account by providing email, username, and password so I can officially be a user.
 * As a user I want to be able to log off so that no one else can hop on my computer and edit my data.  
@@ -31,14 +31,18 @@ The Administrator's responsibility is to manage the users and the content they p
 * As a user I want to be able to swipe on books to like/dislike them so I can easily move from book to book
 * As a user I want my swiping to be recorded in the database so my lists accurately represent my swiping
 
-## Personalizing - User
+## Bookshelf Management - User
 * As a user I want to see the lists of books that I’ve liked, disliked, and marked as want to read so I can keep track of all the info.
 * As a user I want to be able to change the way I organize a book in my bookshelf so I can keep my online info up to date with my real life thoughts.
 * As a user I want to be able to see where the book is located so I can get a physical copy or e-book.
 * As a user I want to be able to put my books on the website so that I can publicize them.
 * As a user I want to be able to swipe on books in a secret genre so that no one else knows I am interested in that genre. 
 
-## User Management - Admin
+## Finding Out Where to Buy or Rent Book - User
+
+## Administration & Moderation - Admin
 
 * As an admin, I want to be able to get updates on what every user posts and comments.
 * As an admin, I want to be able to disable any user who posts inappropriate comments and reviews.
+
+## Provide Books & Data - APIs
