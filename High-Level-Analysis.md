@@ -20,13 +20,16 @@ The Administrator's responsibility is to manage the users and the content they p
 * As a user I want to log in with my email and password so I can use the product. 
 * As a user I want to be able to edit my profile, like my profile picture, so I can customize my online persona.
 
-## Reviewing Books after Reading - User
+## Reviewing Books, Commenting/Chatting, Finding Friends - User
 * As a user I  want to be able to see other users’ comments on books so I can see what people think about a book.
 * As a user I want to be able to leave a comment on a book so I can express my thoughts and interact with the app and with the community.
 
-## Setting Book Preferences - User
+## Swiping Through Books - User
+* As a user I want to be using a clean, efficient, [bootstrapped] web page so I can easily use the site
+* As a user I want to read info about each book so I know more before I make my decision
 * As a user I want to be taken to the main swiping page upon login so I can see new books right away.
-* As a user I want to be able to like, dislike, add, and ignore books, as well as see more info about them so I can start to add books to lists and get better recommendations. (swiping left, right or up).
+* As a user I want to be able to swipe on books to like/dislike them so I can easily move from book to book
+* As a user I want my swiping to be recorded in the database so my lists accurately represent my swiping
 
 ## Personalizing - User
 * As a user I want to see the lists of books that I’ve liked, disliked, and marked as want to read so I can keep track of all the info.
@@ -39,10 +42,3 @@ The Administrator's responsibility is to manage the users and the content they p
 
 * As an admin, I want to be able to get updates on what every user posts and comments.
 * As an admin, I want to be able to disable any user who posts inappropriate comments and reviews.
-
-
-
-
-
-
-
