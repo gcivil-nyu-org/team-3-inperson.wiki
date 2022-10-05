@@ -24,3 +24,10 @@
 ## Deployment
 ![deployment](https://user-images.githubusercontent.com/33405530/194073824-6f1792b6-b992-4ee3-a1c5-f69df199150e.jpg)
 
+## Adv. Recommendation System
+![Rec System (Sequence Diagram)](https://user-images.githubusercontent.com/99764659/194132461-188503c6-2e8d-4c71-9dd7-c5abc9becf5e.jpg)
+
+# Model Architecture
+
+## Recommendation System
+![Rec System (Model Architecture)](https://user-images.githubusercontent.com/99764659/194132756-24e04b59-2b42-414c-a189-e34ead5c9102.jpg)
